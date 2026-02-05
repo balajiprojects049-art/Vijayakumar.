@@ -62,7 +62,7 @@ const AboutSection = () => {
                         </div>
                         <div className="congress-symbol-wrapper">
                             <img
-                                src="/images/congress Symbol.png"
+                                src="/images/congress-symbol.png"
                                 alt="Indian National Congress Symbol"
                                 className="congress-symbol"
                             />

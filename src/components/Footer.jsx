@@ -17,7 +17,7 @@ const Footer = () => {
                         <div className="footer-column">
                             <div className="footer-brand">
                                 <img
-                                    src="/images/congress Symbol.png"
+                                    src="/images/congress-symbol.png"
                                     alt="Congress Symbol"
                                     className="footer-logo"
                                 />

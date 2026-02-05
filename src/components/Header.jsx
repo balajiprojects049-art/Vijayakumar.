@@ -38,7 +38,7 @@ const Header = () => {
                 <div className="header-content">
                     <Link to="/" className="logo">
                         <img
-                            src="/images/congress Symbol.png"
+                            src="/images/congress-symbol.png"
                             alt="Congress Symbol"
                             className="logo-image"
                         />
